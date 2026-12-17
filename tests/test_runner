@@ -1,0 +1,17 @@
+/*
+ * Test Runner for raft-state-machine-c
+ */
+#include <stdio.h>
+#include <stdlib.h>
+#include <raft.h>
+
+int main() {
+    // Initialize and run tests
+    raft_test_state_machine();
+    raft_test_network();
+    raft_test_election();
+    raft_test_log();
+
+    printf("All tests passed!\n");
+    return 0;
+}

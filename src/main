@@ -1,0 +1,12 @@
+/*
+ * Main Entry Point for raft-state-machine-c
+ */
+#include <raft.h>
+
+int main() {
+    raft_init();
+    raft_run();
+    raft_cleanup();
+
+    return 0;
+}
